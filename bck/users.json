@@ -1,0 +1,290 @@
+[
+  {
+    "role": "admin",
+    "username": "admin",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "jesri",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "jeevasri",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "sri",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "selvi",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "jeevasri24bsr025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24BSR025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24BSR024",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr00",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "24tt",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "student",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "dharshini",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "teacher",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "brindha",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "yasiga",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "yash",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr060",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr013",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "karumari",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr043",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr045",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr033",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24BSR018",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "23bsr025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "22bsr025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "21bsr025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "test_t1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "test_s1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "testuser1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "testuser_r1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "final_r1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "24teacher25",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "20bsr025",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "R1",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "TR101",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "vathiyar",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "vathi",
+    "batch": null,
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "teacher1",
+    "batch": "2024-2027",
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "teacher2",
+    "batch": "2024-2027",
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr005",
+    "batch": "24bsr",
+    "email": null
+  },
+  {
+    "role": "teacher",
+    "username": "teacher8",
+    "batch": "24bsr",
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr035",
+    "batch": "24bsr",
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr008",
+    "batch": "24bsr",
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr061",
+    "batch": "24bsr",
+    "email": null
+  },
+  {
+    "role": "student",
+    "username": "24bsr042",
+    "batch": "24bsr",
+    "email": "dharshinim404@gmail.com"
+  },
+  {
+    "role": "student",
+    "username": "24bsr049",
+    "batch": "24bsr",
+    "email": "jeevashwin08507@gmail.com"
+  }
+]

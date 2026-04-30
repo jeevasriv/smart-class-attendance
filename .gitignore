@@ -1,0 +1,9 @@
+node_modules/
+.env
+build/
+dist/
+.DS_Store
+
+# Ignore large ML models
+**/models/
+**/*models*/

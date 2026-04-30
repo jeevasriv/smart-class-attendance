@@ -1,0 +1,32 @@
+[
+  {
+    "id": 22,
+    "name": "student",
+    "username": "student",
+    "blocked": 1
+  },
+  {
+    "id": 26,
+    "name": "yasiga",
+    "username": "yasiga",
+    "blocked": 1
+  },
+  {
+    "id": 29,
+    "name": "anu",
+    "username": "24bsr013",
+    "blocked": 1
+  },
+  {
+    "id": 35,
+    "name": "jeevasri",
+    "username": "24bsr045",
+    "blocked": 1
+  },
+  {
+    "id": 38,
+    "name": "jeeva",
+    "username": "23bsr025",
+    "blocked": 1
+  }
+]
